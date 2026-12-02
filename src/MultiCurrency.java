@@ -8,7 +8,8 @@ public class MultiCurrency {
         return amount.multiply(rate).setScale(6, RoundingMode.HALF_UP);
     }
 
-    public static BigDecimal settle(BigDecimal amount) {
+    public static BigDecimal settle(BigDecimal amount)
+    {
         return amount.setScale(2, RoundingMode.HALF_UP);
     }
 

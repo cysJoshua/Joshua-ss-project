@@ -15,10 +15,9 @@ public class InputToolKit {
         BigDecimal price = readMoneyInRange("Enter a price (1.00 to 500.00): ", min, max);
         System.out.println("You entered: $" + price);
 
-        boolean answer = readYesNo("Do you want to continue? (y/n): ");
+        boolean Answer = readYesNo("Do you want to continue? (y/n): ");
         System.out.println("You entered: " + answer);
     }
-
     public static int readIntInRange(String prompt, int min, int max) {
         Scanner input = new Scanner(System.in);
         int number = 0;
