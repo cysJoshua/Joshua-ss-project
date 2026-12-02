@@ -20,12 +20,11 @@ public class OverloadedFeeCalculator {
                                           BigDecimal fixedFeeDollars, BigDecimal maxCapDollars) {
         BigDecimal rate = customRatePercent.divide(new BigDecimal("100"), 6, RoundingMode.HALF_UP);
         BigDecimal fee = amount.multiply(rate).add(fixedFeeDollars);
-        fee = fee.setScale(2, RoundingMode.HALF_UP);
 
         if (fee.compareTo(maxCapDollars) > 0) {
             return maxCapDollars.setScale(2, RoundingMode.HALF_UP);
         }
-        return fee;
+        return fee.setScale(2, RoundingMode.HALF_UP);
     }
 
     public static void main(String[] args) {
@@ -42,3 +41,4 @@ public class OverloadedFeeCalculator {
         System.out.println("Capped Fee: $" + fee3);
     }
 }
+

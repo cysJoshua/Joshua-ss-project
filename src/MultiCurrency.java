@@ -8,12 +8,11 @@ public class MultiCurrency {
         return amount.multiply(rate).setScale(6, RoundingMode.HALF_UP);
     }
 
-    public static BigDecimal settle(BigDecimal amount)
-    {
+    public static BigDecimal settle(BigDecimal amount) {
         return amount.setScale(2, RoundingMode.HALF_UP);
     }
 
-    // the complier checkes weather the user typed an int or e.g "banana"
+    // the complier check weather the user typed an int or e.g "banana"
     public static BigDecimal getValidAmount(Scanner scanner) {
         while (true) {
             System.out.print("Enter USD amount: ");
@@ -24,3 +23,4 @@ public class MultiCurrency {
             }
         }
     }
+}
